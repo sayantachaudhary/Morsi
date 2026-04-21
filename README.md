@@ -110,10 +110,6 @@ _Interactive sound based decoding quiz for testing knowledge_
 ![Reference](assets/reference-section.png)
 _Aplhabets and Numbers Reference_
 
-## Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for detailed information on how to get started.
-
 ## Bug Reports
 
 Found a bug? Please create an issue with:
@@ -133,20 +129,6 @@ Found a bug? Please create an issue with:
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Author
-
-**Kay Space** - [GitHub Profile](https://github.com/kayspace)
-
-## Show Your Support
-
-If you found this project helpful, please give it a star! It helps others discover the project.
-
-## Acknowledgments
-
-- Thanks to all contributors who help improve this project
-- Inspired by the need to make Morse code learning fun and accessible
-- Built with passion for education and interactive learning
 
 ---
 
